@@ -3027,7 +3027,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Обратный натиск",
+          "name": "Обратный натиск【反蹴】",
           "desc": "[CanDuelGuard:`Блок столкновением`]\n[StartBattle] Получает 3 [SnakeStance:`Змеиной руки`] на следующий ход\n[StartBattle] Повышает счётчик своего [Breath:`Дыхания`] на 2 (До 2 раз за ход)",
           "coinlist": [
             {
@@ -3041,7 +3041,7 @@
         },
         {
           "level": 4,
-          "name": "Обратный натиск",
+          "name": "Обратный натиск【反蹴】",
           "desc": "[CanDuelGuard:`Блок столкновением`]\n[StartBattle] Получает 3 [SnakeStance:`Змеиной руки`] на следующий ход\n[StartBattle] Повышает счётчик своего [Breath:`Дыхания`] на 2 (До 2 раз за ход)\n<style=\"highlight\">[StartBattle] Получает 4 [Breath:`Дыхания`] (До 2 раз за ход)\n[WhenUse] Сила монеты +1 при 10 и более Дыхания</style>",
           "coinlist": [
             {
